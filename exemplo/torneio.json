@@ -1,0 +1,61 @@
+{
+  "title": "Copa Fictícia 2026 — grupos",
+  "format": "groups",
+  "groupSize": 4,
+  "advancePerGroup": 2,
+  "entrants": [
+    "Verde FC",
+    "Azul EC",
+    "Coral SC",
+    "Âmbar AC",
+    "Violeta RC",
+    "Cinza UD",
+    "Rosa Atlético",
+    "Turquesa FC",
+    "Bordô EC",
+    "Oliva SC",
+    "Marinho AC",
+    "Dourado RC",
+    "Prata UD",
+    "Lilás AC",
+    "Cobre SC",
+    "Marfim EC"
+  ],
+  "groupResults": [
+    {
+      "group": "A",
+      "a": "Verde FC",
+      "b": "Marfim EC",
+      "scoreA": 3,
+      "scoreB": 0
+    },
+    {
+      "group": "A",
+      "a": "Turquesa FC",
+      "b": "Bordô EC",
+      "scoreA": 1,
+      "scoreB": 1
+    },
+    {
+      "group": "B",
+      "a": "Azul EC",
+      "b": "Cobre SC",
+      "scoreA": 2,
+      "scoreB": 1
+    },
+    {
+      "group": "C",
+      "a": "Coral SC",
+      "b": "Lilás AC",
+      "scoreA": 2,
+      "scoreB": 2
+    },
+    {
+      "group": "D",
+      "a": "Âmbar AC",
+      "b": "Prata UD",
+      "scoreA": 1,
+      "scoreB": 0
+    }
+  ]
+}

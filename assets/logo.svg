@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<rect width="120" height="120" rx="26" fill="#140a0a"/>
+<g stroke="#f87171" stroke-width="4" fill="none">
+<path d="M18 22 H44 V44 H66"/><path d="M18 52 H44 V44"/>
+<path d="M18 76 H44 V88 H66"/><path d="M18 100 H44 V88"/>
+<path d="M66 44 V66 H88"/><path d="M66 88 V66"/>
+</g>
+<g fill="#f87171"><circle cx="18" cy="22" r="6"/><circle cx="18" cy="52" r="6"/>
+<circle cx="18" cy="76" r="6"/><circle cx="18" cy="100" r="6"/></g>
+<text x="98" y="74" text-anchor="middle" font-family="sans-serif" font-size="26" fill="#facc15">★</text>
+</svg>
